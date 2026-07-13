@@ -1,4 +1,4 @@
-# 📈 TradeSphere – Full Stack Stock Trading Platform
+# 📈 TradeVerse – Full Stack Stock Trading Platform
 
 ![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react)
 ![Node.js](https://img.shields.io/badge/Node.js-Express-green?style=for-the-badge&logo=node.js)
@@ -28,7 +28,7 @@ A modern **full-stack stock trading platform** inspired by **Zerodha Kite**, ena
 ## 📂 Project Structure
 
 ```
-TradeSphere
+TradeVerse
 │
 ├── backend
 │   ├── model
